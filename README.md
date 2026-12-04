@@ -36,11 +36,11 @@ The portfolio is designed to provide a consistent browsing experience across des
 
 **Mobile – Light Mode**
 
-![Mobile Light Mode](screenshots/mobile-light.png)
+![Mobile Light Mode](screenshots/mobile-light.jpeg)
 
 **Mobile – Dark Mode**
 
-![Mobile Dark Mode](screenshots/mobile-dark.png)
+![Mobile Dark Mode](screenshots/mobile-dark.jpeg)
 
 
 ---
