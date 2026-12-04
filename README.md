@@ -199,7 +199,7 @@ I'm looking forward to gaining industry experience and contributing to real-worl
 
 ##  Connect With Me
 
-- **LinkedIn:** [My LinkedIn Profile](YOUR_LINKEDIN_URL)
+- **LinkedIn:** [My LinkedIn Profile](https://www.linkedin.com/in/harshita-singh-9b0752406/)
 - **Email:** harshitasingh12.official@gmail.com
 
 ---
